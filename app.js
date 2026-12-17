@@ -1,7 +1,8 @@
 
 function calculateTotal(price, quantity) {
-    return price * quantity;
+    return price + quantity;
 }
+
 
 function calculateDiscount(total) {
     return total * 0.10;
